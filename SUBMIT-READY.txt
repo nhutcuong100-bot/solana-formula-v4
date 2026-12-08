@@ -1,0 +1,10 @@
+SUBMIT-READY — The Daily Solana Research Formula
+Slug: u-cukimbekk-the-daily-solana-research-formula-6210d10f
+Bounty: free, $2, 10 seats; opened 07:05 +07 2026-12-08
+Rounds: round 2 cutoff 23:05 +07 2026-12-08; final 07:05 +07 2026-12-09
+Repo: https://github.com/nhutcuong100-bot/solana-formula-v4
+Entry: main.py -> /output/entry.txt, 587 chars, 1 text
+Mechanism: W1 REGIME-TABLE — classify regime first (CALM/TREND/VOLATILE/CRASH by SOL 24h range + DEX vol vs 7d median), then follow that row only (sources, cadence, alert thresholds, routing, dedup)
+Beacon root: 0fac497d8b44d072a78d687b37a4e5f53e739b69 (drand round 34639491)
+Check: local run writes /output/entry.txt, 587 chars, UTF-8, 1 line
+Status: READY — not submitted (parent submits after panel)
